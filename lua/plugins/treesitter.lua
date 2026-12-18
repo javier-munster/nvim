@@ -13,6 +13,8 @@ local parsers = {
 	"jsdoc",
 	"json",
 	"lua",
+	"markdown",
+	"markdown_inline", -- injected into markdown, so the FileType autocmd never installs it
 	"prisma",
 	"python",
 	"ruby",
